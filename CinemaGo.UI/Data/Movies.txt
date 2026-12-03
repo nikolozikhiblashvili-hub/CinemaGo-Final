@@ -1,0 +1,6 @@
+// MovieID | Title | Genre | DurationMinutes | AgeRating
+M01 | Dune | Sci-Fi | 166 | 12+
+M02 | The Holdovers | Drama | 133 | 12+
+M03 | Inside Out 2 | Animation | 96 | 6+
+M04 | Game OF Thorns | Fantastic | 60 | 17+
+M05 | The Godfather | Drama | 120 | 17+

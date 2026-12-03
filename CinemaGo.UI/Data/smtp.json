@@ -1,0 +1,9 @@
+{
+  "Enabled": true,
+  "Host": "smtp.gmail.com",
+  "Port": 587,
+  "EnableSsl": true,
+  "Username": "stepbackend69@gmail.com",
+  "Password": "aptl yzpk uqdj evju",
+  "From": "stepbackend69@gmail.com"
+}

@@ -1,0 +1,2 @@
+// BookingID | UserID | SessionID | Row | Seat | TicketType | Price | TicketCode | Status
+B501 | 1003 | S103 | 5 | 4 | VIP | 16.00 ₾ | CG-5KLBEB | Cancelled

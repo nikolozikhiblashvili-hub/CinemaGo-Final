@@ -1,6 +1,6 @@
 <Solution>
-  <Project Path="../../../../Desktop/CinemaGo-Final/CinemaGo/CinemaGo.Application/CinemaGo.Application.csproj" />
-  <Project Path="../../../../Desktop/CinemaGo-Final/CinemaGo/CinemaGo.Domain/CinemaGo.Domain.csproj" />
-  <Project Path="../../../../Desktop/CinemaGo-Final/CinemaGo/CinemaGo.Infrastructure/CinemaGo.Infrastructure.csproj" />
-  <Project Path="../../../../Desktop/CinemaGo-Final/CinemaGo/CinemaGo.UI/CinemaGo.UI.csproj" />
+  <Project Path="CinemaGo.Application/CinemaGo.Application.csproj" />
+  <Project Path="CinemaGo.Domain/CinemaGo.Domain.csproj" />
+  <Project Path="CinemaGo.Infrastructure/CinemaGo.Infrastructure.csproj" />
+  <Project Path="CinemaGo.UI/CinemaGo.UI.csproj" />
 </Solution>

@@ -1,0 +1,5 @@
+// ID | Username | Password | Email | Role
+1001 | nino88 | pass123 | nino@example.com | customer
+9001 | cinema_admin | adminPass | admin@cinemago.ge | admin
+1002 | nika | nika123 | gaxivay534@dsmspaces.com | customer
+1003 | kiko | nina123 | dekicin324@dsmspaces.com | customer

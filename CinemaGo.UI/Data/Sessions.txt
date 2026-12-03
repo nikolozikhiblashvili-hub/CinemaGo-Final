@@ -1,0 +1,7 @@
+// SessionID | MovieID | HallID | StartDateTime | StandardPrice | VipPrice | Status
+S101 | M01 | H1 | 2026-11-25 19:30 | 18.00 ₾ | 30.00 ₾ | Active
+S102 | M02 | H2 | 2026-11-25 20:00 | 15.00 ₾ | 25.00 ₾ | Active
+S103 | M03 | H1 | 2026-11-26 16:00 | 12.00 ₾ | 20.00 ₾ | Active
+S104 | M02 | H1 | 2026-12-29 12:00 | 20.00 ₾ | 25.00 ₾ | Cancelled
+S105 | M04 | H1 | 2026-12-29 12:00 | 10.00 ₾ | 20.00 ₾ | Active
+S106 | M05 | H2 | 2027-01-01 10:00 | 20.00 ₾ | 25.00 ₾ | Active

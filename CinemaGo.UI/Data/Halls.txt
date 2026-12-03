@@ -1,0 +1,3 @@
+// HallID | Name | Rows | SeatsPerRow | VipRows (last N rows)
+H1 | Hall 1 | 6 | 8 | 2
+H2 | Hall 2 | 8 | 10 | 3
